@@ -41,3 +41,5 @@ The model uses a **U-Net** based generator for its superior skip connections and
 1. Clone the repository:
    ```bash
    git clone (https://github.com/Imon39/Trustworthy-FewShot-GAN-PCB-Xray.git)
+2. Live prototype Demo: https://trustworthy-fewshot-gan-pcb-xray-m7hdbxrlzkbewkjmpd5gk8.streamlit.app/
+   
